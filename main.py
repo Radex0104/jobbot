@@ -12,7 +12,7 @@ from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
 from aiogram.fsm.storage.memory import MemoryStorage
 
-TOKEN = "8173830877:AAHSaXK1ca4lHERdndU2nmH3_deXpMvgqig"
+TOKEN = ""
 DB_FILE = "users_db.json"
 ADMIN_IDS = {1996985814, }
 
